@@ -4,14 +4,14 @@
     "yearEnd": "Present",
     "title": "Manager, Value Engineering Group",
     "company": "FIE Co.",
-    "description": "Appointed by the CEO to lead a multidisciplinary team of 8, with engineers from process, mechanical equipment, piping, electrical, automation and civil/structural backgrounds. The group combines economic review and optimization of designs with a BIM office that collects 3D models, builds the integrated 3D model in Navisworks and runs clash detection."
+    "description": "Appointed by the CEO to lead a multidisciplinary team of 8, with engineers from process, mechanical equipment, piping, electrical, automation and civil/structural backgrounds. The team has reviewed more than 50 of the company's own designs under my lead. The group combines economic review and optimization of designs with a BIM office that collects 3D models, builds the integrated 3D model in Navisworks and runs clash detection."
   },
   {
     "yearStart": "2026",
     "yearEnd": "Present",
-    "title": "Structural Engineering Platform (final testing)",
+    "title": "Structural Engineering Platform",
     "company": "Own product",
-    "description": "Created a platform that automates structural design workflows: taking ETABS models to reinforced Revit models and drawing sheets, sizing foundations and passing them to SAFE, estimating quantities, and producing calculation sheets in which every result is traceable to its inputs, formulas and code clause. Now in the final stages of testing, and ready to demo and use."
+    "description": "Created a platform that automates structural design workflows: taking ETABS models to reinforced Revit models and drawing sheets, sizing foundations and passing them to SAFE, estimating quantities, and producing calculation sheets in which every result is traceable to its inputs, formulas and code clause. Ready to demo."
   },
   {
     "yearStart": "2026",
@@ -25,7 +25,7 @@
     "yearEnd": "Present",
     "title": "Digital Engineering Lead",
     "company": "FIE Co.",
-    "description": "Implementing Building Information Modeling (BIM) workflows. Designing engineering data architecture for predictive quantity estimation (AI/ML-ready datasets) CDE setup, document digitalization, and workflow optimization."
+    "description": "Introduced Building Information Modeling (BIM) workflows and a common data environment, and structured quantities from past projects into datasets for estimating new ones."
   },
   {
     "yearStart": "2023",
@@ -39,14 +39,14 @@
     "yearEnd": "2023",
     "title": "Project Manager",
     "company": "FIE Co.",
-    "description": "Implemented value engineering for one of the company's projects, improving the cost-benefit ratio of the sports hall steel structure by 20%, which led to the CEO appointing me as Project Manager. Led EPC contract execution of a sports complex and artificial lake, overseeing structural, architectural, and mechanical design, detailing, and on-site supervision to ensure compliance and optimize efficiency."
+    "description": "Led EPC contract execution of a sports complex and artificial lake, overseeing structural, architectural, and mechanical design, detailing, and on-site supervision to ensure compliance and optimize efficiency."
   },
   {
     "yearStart": "2018",
     "yearEnd": "2021",
     "title": "Structural Designer",
     "company": "FIE Co.",
-    "description": "Design of various industrial structures, including industrial warehouses, workshops, furnaces, screening structures, pipe racks, equipment foundations, material handling systems, electrical rooms, pump stations, and more. "
+    "description": "Design of various industrial structures, including industrial warehouses, workshops, furnaces, screening structures, pipe racks, equipment foundations, material handling systems, electrical rooms, pump stations, and more. Selected a moment frame for a sports hall with a 50 m clear span, cutting cost by about 20%, which led to the CEO appointing me as Project Manager."
   },
   {
     "yearStart": "2016",
@@ -57,9 +57,9 @@
   },
   {
     "yearStart": "2014",
-    "yearEnd": "Present", "partTime": true,
+    "yearEnd": "2026", "partTime": true,
     "title": "Freelance Structural Designer",
     "company": "Independent",
-    "description": "Provided structural design for 20+ industrial and residential projects, ensuring compliance with local and international specification codes. Led a team of 4 engineers and drafters, optimizing workflows to deliver projects on time."
+    "description": "Provided structural design for 20+ industrial and residential projects, most recently a wood-frame retrofit in Toronto for a Canadian engineer."
   }
 ]

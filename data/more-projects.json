@@ -35,7 +35,7 @@
     "category": "Steel Structure",
     "year": "2020",
     "location": "Fars",
-    "client": "Steelmaking Plant | FIE Co. / Danieli",
+    "client": "Steelmaking Plant | FIE Co. (basic design: Danieli)",
     "description": "Supporting structures for conveyors NBC05/06, hoppers HH01/02, and industrial staircases at Neyriz Steel Plant. Overturning control and lateral displacement checks.",
     "tags": ["Truss", "Conveyor Support", "Connections"]
   },
@@ -55,7 +55,7 @@
     "category": "Concrete Structure",
     "year": "2018",
     "location": "Fars",
-    "client": "Steelmaking Plant | FIE Co. / Danieli",
+    "client": "Steelmaking Plant | FIE Co. (basic design: Danieli)",
     "description": "Electrical building for Neyriz Steel Plant water supply. RC superstructure with live loads up to 1000 kg/m², raft & isolated footings, soil–structure interaction.",
     "tags": ["Raft Foundation", "Soil Pressure", "Snow Load"]
   },
