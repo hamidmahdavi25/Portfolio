@@ -1,5 +1,21 @@
 [
   {
+    "id": "p21",
+    "title": "Structural Engineering Platform (in development)",
+    "category": "Software",
+    "year": "2026",
+    "location": "Web",
+    "client": "Own product",
+    "description": "A platform that automates structural design workflows, from the analysis model to calculation sheets, quantities and drawings.",
+    "scope": "ETABS to Revit: members, reinforcement and drawing sheets; foundation sizing and export from ETABS to SAFE; concrete and rebar quantity estimation; traceable calculation sheets; building-code search; plane-frame analysis; DWG/PDF conversion.",
+    "keyFigures": "23 calculation modules across loading, steel, concrete and foundations. On a sample building, 27 A1 sheets were generated from the ETABS model.",
+    "myRole": "Founder: concept, engineering logic, product design and development with AI coding tools.",
+    "challenge": "Keeping automated results checkable: each calculation shows its inputs, units, assumptions, formulas with values substituted, and the code clause it came from.",
+    "tags": ["Design Automation", "ETABS", "Revit", "SAFE", "Calculation Sheets"],
+    "images": 6,
+    "video": "./videos/platform.mp4"
+  },
+  {
     "id": "p1",
     "title": "Cooling Tower & Water Tanks",
     "category": "Concrete Structure",

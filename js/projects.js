@@ -41,6 +41,48 @@ function coverAlt(base, idx, n) {
   return n > 1 ? `${base} — image ${idx + 1} of ${n}` : base;
 }
 
+/* ── Optional project video ──
+   A project with a "video" path in projects.json shows a silent looping clip in the
+   first slot of its cover; the arrows and dots still lead to the images. A click
+   opens the clip enlarged, with controls. */
+function buildCoverVideo(path, poster, label) {
+  const video = document.createElement('video');
+  video.className = 'pcover-video';
+  video.src = path;
+  video.poster = poster;
+  video.muted = true;
+  video.loop = true;
+  video.playsInline = true;
+  video.preload = 'none';
+  video.setAttribute('aria-label', label);
+  // Play only while on screen, and never for visitors who asked for less motion
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) video.play().catch(() => {});
+      else video.pause();
+    }, { threshold: 0.4 }).observe(video);
+  }
+  return video;
+}
+
+function openVideo(path, label) {
+  const dialog = document.createElement('dialog');
+  dialog.className = 'vdialog';
+  dialog.setAttribute('aria-label', label);
+  const video = document.createElement('video');
+  Object.assign(video, { src: path, controls: true, muted: true, loop: true, autoplay: true, playsInline: true });
+  const closeBtn = document.createElement('button');
+  closeBtn.className = 'vdialog-close';
+  closeBtn.textContent = '×';
+  closeBtn.setAttribute('aria-label', 'Close video');
+  closeBtn.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+  dialog.addEventListener('close', () => dialog.remove());
+  dialog.append(video, closeBtn);
+  document.body.appendChild(dialog);
+  dialog.showModal();
+}
+
 function getCoverIndex(card) {
   return parseInt(card.dataset.coverIndex || '0', 10);
 }
@@ -52,6 +94,8 @@ function setCoverIndex(card, images, index) {
   const coverImgEl = card.querySelector('.pcover > img');
   applyResponsiveSrc(coverImgEl, images[idx], 'cover', card.dataset.title);
   coverImgEl.alt = coverAlt(card.dataset.alt || card.dataset.title, idx, images.length);
+  // display:none also takes the clip out of view, so the observer pauses it
+  card.querySelector('.pcover').classList.toggle('show-video', idx === 0 && !!card.dataset.video);
   card.querySelectorAll('.pdot').forEach((d, i) => d.classList.toggle('active', i === idx));
   const navEls = card.querySelectorAll('.pcover-nav');
   navEls.forEach(n => n.style.display = images.length > 1 ? 'flex' : 'none');
@@ -171,7 +215,9 @@ function initCoverInteraction(cover, images, card) {
     }
 
     // Clean click (no significant movement, not zoomed) → open lightbox
-    if (!moved && zoom <= 1) {
+    if (!moved && zoom <= 1 && cover.classList.contains('show-video')) {
+      openVideo(card.dataset.video, `${card.dataset.title}, video`);
+    } else if (!moved && zoom <= 1) {
       openLightbox(images, card.dataset.title, 0);
     }
   };
@@ -233,6 +279,11 @@ function renderCard(project) {
   if (images.length > 1) cover.classList.add('has-album');
   cover.style.cursor = 'pointer';
   cover.append(coverImg, overlay, prevBtn, nextBtn, zoomBtn);
+  if (project.video) {
+    card.dataset.video = project.video;
+    cover.classList.add('show-video');
+    overlay.before(buildCoverVideo(project.video, imgSources(images[0]).smWebp, `${project.title}, video`));
+  }
   initCoverInteraction(cover, images, card);
 
   const dots = document.createElement('div');
