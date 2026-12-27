@@ -1,5 +1,26 @@
 [
   {
+    "yearStart": "2026",
+    "yearEnd": "Present",
+    "title": "Manager, Value Engineering Group",
+    "company": "FIE Co.",
+    "description": "Appointed by the CEO to lead a team of 8. The group combines economic review and optimization of designs with a BIM office that collects 3D models, builds the integrated 3D model in Navisworks and runs clash detection."
+  },
+  {
+    "yearStart": "2026",
+    "yearEnd": "Present",
+    "title": "Structural Engineering Platform (in development)",
+    "company": "Own product",
+    "description": "Building a platform that automates structural design workflows: taking ETABS models to reinforced Revit models and drawing sheets, sizing foundations and passing them to SAFE, estimating quantities, and producing calculation sheets in which every result is traceable to its inputs, formulas and code clause."
+  },
+  {
+    "yearStart": "2026",
+    "yearEnd": "",
+    "title": "Atlas — Engineering Data & Quantity Estimation Platform",
+    "company": "Own product · Sold to FIE Co.",
+    "description": "Designed and built, using AI coding tools, a bilingual (English/Persian) web platform that brings historical EPC data (MTOs, BOQs, equipment lists, design deliverables) into one governed repository, with a tender workspace, a searchable document archive, and quantity prediction and benchmarking tools in preview."
+  },
+  {
     "yearStart": "2025",
     "yearEnd": "Present",
     "title": "Digital Engineering Lead",
@@ -8,7 +29,7 @@
   },
   {
     "yearStart": "2023",
-    "yearEnd": "Present",  "partTime": true,
+    "yearEnd": "2026",  "partTime": true,
     "title": "Senior Engineer (Value Engineering Group)",
     "company": "FIE Co.",
     "description": "Led the evaluation of structural and architectural designs prepared by engineering teams from both technical and economic standpoints. One case involved applying section 6.7.2 of ACI 313-16, allowing the neglect of overpressure effects from stored material in silo foundation design. This optimization eliminated the need for 71 concrete piles (each 25 meters long), significantly reducing construction costs."

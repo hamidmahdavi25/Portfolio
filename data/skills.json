@@ -12,7 +12,8 @@
       { "name": "Value Engineering",       "highlight": false },
       { "name": "Reinforcement Detailing", "highlight": false },
       { "name": "Shop Drawings",           "highlight": false },
-      { "name": "BIM Coordination",        "highlight": false }
+      { "name": "BIM Coordination",        "highlight": false },
+      { "name": "Clash Detection",         "highlight": false }
     ]
   },
   {
@@ -38,7 +39,8 @@
       { "name": "Mathcad",             "highlight": false },
       { "name": "AI/ML Datasets",      "highlight": false },
       { "name": "CDE Setup",           "highlight": false },
-      { "name": "Workflow Automation",  "highlight": false }
+      { "name": "Workflow Automation",  "highlight": false },
+      { "name": "AI-Assisted Development", "highlight": false }
     ]
   }
 ]

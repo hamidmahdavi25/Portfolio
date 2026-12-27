@@ -1,5 +1,21 @@
 [
   {
+    "id": "p20",
+    "title": "Atlas — Engineering Data & Quantity Estimation Platform",
+    "category": "Software",
+    "year": "2026",
+    "location": "Web",
+    "client": "Own product | Sold to FIE Co.",
+    "description": "A bilingual (English/Persian) web platform that brings historical EPC data into one governed repository, so that quantities for new tenders can build on past projects.",
+    "scope": "Data repository with an editable data model, data entry with an approval workflow, tender workspace with Excel export, side-by-side asset benchmarking, searchable document archive, and quantity prediction in preview.",
+    "keyFigures": "10 engineering disciplines; 153 asset types; more than 3,100 modeled data fields.",
+    "myRole": "Concept, data model, product design and development with AI coding tools.",
+    "challenge": "Turning scattered spreadsheets from many disciplines into one structure in which records can be compared and reused. Screenshots show sample data.",
+    "tags": ["Data Platform", "Quantity Estimation", "EPC", "AI-Assisted Development"],
+    "images": 7,
+    "video": "./videos/atlas.mp4"
+  },
+  {
     "id": "p21",
     "title": "Structural Engineering Platform (in development)",
     "category": "Software",
