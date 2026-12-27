@@ -4,21 +4,21 @@
     "yearEnd": "Present",
     "title": "Manager, Value Engineering Group",
     "company": "FIE Co.",
-    "description": "Appointed by the CEO to lead a team of 8. The group combines economic review and optimization of designs with a BIM office that collects 3D models, builds the integrated 3D model in Navisworks and runs clash detection."
+    "description": "Appointed by the CEO to lead a multidisciplinary team of 8, with engineers from process, mechanical equipment, piping, electrical, automation and civil/structural backgrounds. The group combines economic review and optimization of designs with a BIM office that collects 3D models, builds the integrated 3D model in Navisworks and runs clash detection."
   },
   {
     "yearStart": "2026",
     "yearEnd": "Present",
-    "title": "Structural Engineering Platform (in development)",
+    "title": "Structural Engineering Platform (final testing)",
     "company": "Own product",
-    "description": "Building a platform that automates structural design workflows: taking ETABS models to reinforced Revit models and drawing sheets, sizing foundations and passing them to SAFE, estimating quantities, and producing calculation sheets in which every result is traceable to its inputs, formulas and code clause."
+    "description": "Created a platform that automates structural design workflows: taking ETABS models to reinforced Revit models and drawing sheets, sizing foundations and passing them to SAFE, estimating quantities, and producing calculation sheets in which every result is traceable to its inputs, formulas and code clause. Now in the final stages of testing, and ready to demo and use."
   },
   {
     "yearStart": "2026",
     "yearEnd": "",
     "title": "Atlas — Engineering Data & Quantity Estimation Platform",
     "company": "Own product · Sold to FIE Co.",
-    "description": "Designed and built, using AI coding tools, a bilingual (English/Persian) web platform that brings historical EPC data (MTOs, BOQs, equipment lists, design deliverables) into one governed repository, with a tender workspace, a searchable document archive, and quantity prediction and benchmarking tools in preview."
+    "description": "Designed and built, using AI coding tools, a web platform that brings historical EPC data (MTOs, BOQs, equipment lists, design deliverables) into one governed repository, with a tender workspace, a searchable document archive, and quantity prediction and benchmarking tools in preview. Deployed company-wide and in active use, after approval by the company's IT department against its standards, and integrated with internal systems via APIs through the company's gateway."
   },
   {
     "yearStart": "2025",
