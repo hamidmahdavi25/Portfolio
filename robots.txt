@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hamidmahdavi.com/sitemap.xml
+Sitemap: https://hamidmahdavi25.github.io/Portfolio/sitemap.xml

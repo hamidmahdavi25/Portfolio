@@ -1,6 +1,6 @@
 # Hamid Mahdavi — Portfolio
 
-Personal portfolio of a Senior Structural Designer, live at **[hamidmahdavi.com](https://hamidmahdavi.com/)**.
+Personal portfolio of a Senior Structural Designer, live at **[hamidmahdavi25.github.io/Portfolio](https://hamidmahdavi25.github.io/Portfolio/)**.
 
 Dependency-free static site on GitHub Pages — no frameworks, no build step. HTML, CSS, vanilla JS, and JSON.
 
